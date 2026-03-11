@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1 - Calculator Program</title>
+</head>
+
+<body>
+    <!-- <script src="task1.js"></script> -->
+    <script>
+        let operation = prompt("Enter operation (+, -, *, /):");
+        let num1 = Number(prompt("Enter the first number:"));
+        let num2 = Number(prompt("Enter the second number:"));
+
+        let result;
+
+        // math operations
+        if (operation === "+") {
+            result = num1 + num2;
+        } else if (operation === "-") {
+            result = num1 - num2;
+        } else if (operation === "*") {
+            result = num1 * num2;
+        } else if (operation === "/") {
+            result = num2 !== 0 ? num1 / num2 : "Error (Cannot divide by zero)";
+        } else {
+            result = "Invalid Operation";
+        }
+
+        // Display in console
+        let output = `${num1} ${operation} ${num2} = ${result}`;
+        console.log(output);
+
+        // Display on HTML
+        document.body.innerHTML =
+            `<h1>Calculator Result</h1>
+        <p>${output}</p>`;
+    </script>
+</body>
+
+</html>
